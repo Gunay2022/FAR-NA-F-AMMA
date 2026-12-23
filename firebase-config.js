@@ -1,9 +1,9 @@
-// Replace this entire object with the firebaseConfig object from YOUR Firebase web app.
+
 export const firebaseConfig = {
-  apiKey: "PASTE_YOUR_API_KEY",
-  authDomain: "PASTE_YOUR_PROJECT.firebaseapp.com",
-  projectId: "PASTE_YOUR_PROJECT_ID",
-  storageBucket: "PASTE_YOUR_STORAGE_BUCKET",
-  messagingSenderId: "PASTE_YOUR_MESSAGING_SENDER_ID",
-  appId: "PASTE_YOUR_APP_ID"
+  apiKey: "AIzaSyBJSBckUkboT5UyCQ5ZE7kVP0qIPrIBW-4",
+  authDomain: "gunay2022-farina-fiamma.firebaseapp.com",
+  projectId: "gunay2022-farina-fiamma",
+  storageBucket: "gunay2022-farina-fiamma.firebasestorage.app",
+  messagingSenderId: "630944517894",
+  appId: "1:630944517894:web:0e446af5ce11f280639887"
 };
