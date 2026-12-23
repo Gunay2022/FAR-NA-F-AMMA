@@ -1,0 +1,1518 @@
+{
+  "restaurant": {
+    "name": "Farina & Fiamma",
+    "description": "Farina & Fiamma brings together the comfort of traditional Italian cooking and the creativity of a contemporary kitchen. Inspired by regional Italian culinary traditions, our menu celebrates handmade pasta, oven-baked pizzas, seasonal ingredients and carefully prepared desserts. Every dish is designed to express the natural character of its ingredients through balanced flavors, thoughtful presentation and authentic cooking techniques."
+  },
+  "menuItems": [
+    {
+      "id": "bruschetta",
+      "name": "Bruschetta al Pomodoro",
+      "category": "Antipasti",
+      "description": "Toasted rustic bread topped with chopped tomatoes, fragrant basil, garlic and olive oil.",
+      "price": 210,
+      "prepTime": 10,
+      "photoPath": "images/bruschetta.jpg",
+      "recipe": [
+        {
+          "ingredientId": "rustic-bread",
+          "name": "Rustic bread",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato",
+          "name": "Tomato",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "garlic",
+          "name": "Garlic",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "basil",
+          "name": "Basil",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "caprese",
+      "name": "Insalata Caprese",
+      "category": "Antipasti",
+      "description": "Fresh mozzarella and ripe tomatoes layered with basil leaves and extra virgin olive oil.",
+      "price": 280,
+      "prepTime": 8,
+      "photoPath": "images/caprese.jpg",
+      "recipe": [
+        {
+          "ingredientId": "mozzarella",
+          "name": "Mozzarella",
+          "quantity": 125,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato",
+          "name": "Tomato",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "basil",
+          "name": "Basil",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "arancini",
+      "name": "Arancini Siciliani",
+      "category": "Antipasti",
+      "description": "Golden, crispy rice balls filled with melted mozzarella and served with tomato sauce.",
+      "price": 260,
+      "prepTime": 20,
+      "photoPath": "images/arancini.jpg",
+      "recipe": [
+        {
+          "ingredientId": "cooked-arborio-rice",
+          "name": "Cooked Arborio rice",
+          "quantity": 160,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mozzarella",
+          "name": "Mozzarella",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "egg",
+          "name": "Egg",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "breadcrumbs",
+          "name": "Breadcrumbs",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "flour",
+          "name": "Flour",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "frying-oil",
+          "name": "Frying oil",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "involtini",
+      "name": "Involtini di Melanzane",
+      "category": "Antipasti",
+      "description": "Grilled eggplant ribbons wrapped around creamy ricotta and finished with tomato sauce.",
+      "price": 270,
+      "prepTime": 20,
+      "photoPath": "images/involtini.jpg",
+      "recipe": [
+        {
+          "ingredientId": "eggplant",
+          "name": "Eggplant",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "ricotta",
+          "name": "Ricotta",
+          "quantity": 90,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "basil",
+          "name": "Basil",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "carbonara",
+      "name": "Spaghetti alla Carbonara",
+      "category": "Pasta & Risotto",
+      "description": "Spaghetti coated in a silky egg and Pecorino sauce with crisp guanciale and freshly ground black pepper.",
+      "price": 390,
+      "prepTime": 20,
+      "photoPath": "images/carbonara.jpg",
+      "recipe": [
+        {
+          "ingredientId": "spaghetti",
+          "name": "Spaghetti",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "guanciale",
+          "name": "Guanciale",
+          "quantity": 60,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "egg",
+          "name": "Egg",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "pecorino",
+          "name": "Pecorino",
+          "quantity": 35,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "black-pepper",
+          "name": "Black pepper",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "tagliatelle",
+      "name": "Tagliatelle al Ragù",
+      "category": "Pasta & Risotto",
+      "description": "Wide ribbons of fresh pasta tossed with a slow-cooked beef and tomato ragù and grated Parmesan.",
+      "price": 440,
+      "prepTime": 25,
+      "photoPath": "images/tagliatelle.jpg",
+      "recipe": [
+        {
+          "ingredientId": "fresh-tagliatelle",
+          "name": "Fresh tagliatelle",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "prepared-beef-ragu",
+          "name": "Prepared beef ragù",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 5,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "arrabbiata",
+      "name": "Penne all’Arrabbiata",
+      "category": "Pasta & Risotto",
+      "description": "Penne dressed in a lively tomato sauce flavored with garlic, chili and parsley.",
+      "price": 320,
+      "prepTime": 18,
+      "photoPath": "images/arrabbiata.jpg",
+      "recipe": [
+        {
+          "ingredientId": "penne",
+          "name": "Penne",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "garlic",
+          "name": "Garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "chili",
+          "name": "Chili",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "parsley",
+          "name": "Parsley",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "risotto",
+      "name": "Risotto ai Funghi",
+      "category": "Pasta & Risotto",
+      "description": "Creamy Arborio rice slowly cooked with mushrooms, vegetable stock, butter and Parmesan.",
+      "price": 410,
+      "prepTime": 30,
+      "photoPath": "images/risotto.jpg",
+      "recipe": [
+        {
+          "ingredientId": "arborio-rice",
+          "name": "Arborio rice",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mushrooms",
+          "name": "Mushrooms",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "vegetable-stock",
+          "name": "Vegetable stock",
+          "quantity": 400,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "onion",
+          "name": "Onion",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "butter",
+          "name": "Butter",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "gnocchi",
+      "name": "Gnocchi al Pesto",
+      "category": "Pasta & Risotto",
+      "description": "Soft potato gnocchi coated in a fresh basil sauce with pine nuts, garlic and Parmesan.",
+      "price": 370,
+      "prepTime": 20,
+      "photoPath": "images/gnocchi.jpg",
+      "recipe": [
+        {
+          "ingredientId": "potato-gnocchi",
+          "name": "Potato gnocchi",
+          "quantity": 200,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "basil",
+          "name": "Basil",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "pine-nuts",
+          "name": "Pine nuts",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "garlic",
+          "name": "Garlic",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "margherita",
+      "name": "Pizza Margherita",
+      "category": "Pizza",
+      "description": "A traditional pizza featuring tomato sauce, milky mozzarella and fresh basil on a light, golden crust.",
+      "price": 350,
+      "prepTime": 18,
+      "photoPath": "images/margherita.jpg",
+      "recipe": [
+        {
+          "ingredientId": "pizza-dough",
+          "name": "Pizza dough",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mozzarella",
+          "name": "Mozzarella",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "basil",
+          "name": "Basil",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 10,
+          "unit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "diavola",
+      "name": "Pizza Diavola",
+      "category": "Pizza",
+      "description": "A boldly flavored pizza topped with spicy salami, melted mozzarella and chili.",
+      "price": 430,
+      "prepTime": 18,
+      "photoPath": "images/diavola.jpg",
+      "recipe": [
+        {
+          "ingredientId": "pizza-dough",
+          "name": "Pizza dough",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mozzarella",
+          "name": "Mozzarella",
+          "quantity": 120,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "spicy-salami",
+          "name": "Spicy salami",
+          "quantity": 70,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "chili",
+          "name": "Chili",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "quattro",
+      "name": "Pizza Quattro Formaggi",
+      "category": "Pizza",
+      "description": "A rich white pizza combining mozzarella, Gorgonzola, Fontina and Parmesan.",
+      "price": 460,
+      "prepTime": 18,
+      "photoPath": "images/quattro.jpg",
+      "recipe": [
+        {
+          "ingredientId": "pizza-dough",
+          "name": "Pizza dough",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mozzarella",
+          "name": "Mozzarella",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "gorgonzola",
+          "name": "Gorgonzola",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "fontina",
+          "name": "Fontina",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 5,
+          "unit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "ortolana",
+      "name": "Pizza Ortolana",
+      "category": "Pizza",
+      "description": "A colorful vegetable pizza featuring grilled eggplant, zucchini, peppers and mozzarella.",
+      "price": 390,
+      "prepTime": 20,
+      "photoPath": "images/ortolana.jpg",
+      "recipe": [
+        {
+          "ingredientId": "pizza-dough",
+          "name": "Pizza dough",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mozzarella",
+          "name": "Mozzarella",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "eggplant",
+          "name": "Eggplant",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "zucchini",
+          "name": "Zucchini",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "bell-pepper",
+          "name": "Bell pepper",
+          "quantity": 50,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 10,
+          "unit": "ml"
+        }
+      ]
+    },
+    {
+      "id": "cacciatora",
+      "name": "Pollo alla Cacciatora",
+      "category": "Secondi",
+      "description": "Tender chicken simmered with tomatoes, vegetables, olives and aromatic rosemary.",
+      "price": 480,
+      "prepTime": 40,
+      "photoPath": "images/cacciatora.jpg",
+      "recipe": [
+        {
+          "ingredientId": "chicken-thigh",
+          "name": "Chicken thigh",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "onion",
+          "name": "Onion",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "carrot",
+          "name": "Carrot",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "celery",
+          "name": "Celery",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olives",
+          "name": "Olives",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "rosemary",
+          "name": "Rosemary",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 3,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "saltimbocca",
+      "name": "Saltimbocca alla Romana",
+      "category": "Secondi",
+      "description": "Thin veal slices layered with prosciutto and sage, gently cooked in a buttery pan sauce.",
+      "price": 620,
+      "prepTime": 25,
+      "photoPath": "images/saltimbocca.jpg",
+      "recipe": [
+        {
+          "ingredientId": "veal",
+          "name": "Veal",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "prosciutto",
+          "name": "Prosciutto",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "sage",
+          "name": "Sage",
+          "quantity": 4,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "butter",
+          "name": "Butter",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "flour",
+          "name": "Flour",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "white-wine",
+          "name": "White wine",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "black-pepper",
+          "name": "Black pepper",
+          "quantity": 1,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "parmigiana",
+      "name": "Parmigiana di Melanzane",
+      "category": "Secondi",
+      "description": "Baked layers of eggplant, mozzarella, tomato sauce and Parmesan with a golden cheese topping.",
+      "price": 380,
+      "prepTime": 30,
+      "photoPath": "images/parmigiana.jpg",
+      "recipe": [
+        {
+          "ingredientId": "eggplant",
+          "name": "Eggplant",
+          "quantity": 250,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mozzarella",
+          "name": "Mozzarella",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 30,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "basil",
+          "name": "Basil",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 2,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "polpette",
+      "name": "Polpette al Sugo",
+      "category": "Secondi",
+      "description": "Juicy Italian-style beef meatballs slowly simmered in tomato sauce and finished with fresh basil.",
+      "price": 460,
+      "prepTime": 30,
+      "photoPath": "images/polpette.jpg",
+      "recipe": [
+        {
+          "ingredientId": "ground-beef",
+          "name": "Ground beef",
+          "quantity": 180,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "egg",
+          "name": "Egg",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "breadcrumbs",
+          "name": "Breadcrumbs",
+          "quantity": 25,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parmesan",
+          "name": "Parmesan",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "garlic",
+          "name": "Garlic",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "parsley",
+          "name": "Parsley",
+          "quantity": 5,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "tomato-sauce",
+          "name": "Tomato sauce",
+          "quantity": 150,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "olive-oil",
+          "name": "Olive oil",
+          "quantity": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "salt",
+          "name": "Salt",
+          "quantity": 3,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "tiramisu",
+      "name": "Tiramisù",
+      "category": "Dolci",
+      "description": "Espresso-soaked ladyfingers layered with smooth mascarpone cream and finished with cocoa powder.",
+      "price": 280,
+      "prepTime": 15,
+      "photoPath": "images/tiramisu.jpg",
+      "recipe": [
+        {
+          "ingredientId": "ladyfingers",
+          "name": "Ladyfingers",
+          "quantity": 45,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mascarpone",
+          "name": "Mascarpone",
+          "quantity": 80,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "pasteurized-egg-yolk",
+          "name": "Pasteurized egg yolk",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "sugar",
+          "name": "Sugar",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "espresso",
+          "name": "Espresso",
+          "quantity": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "cocoa-powder",
+          "name": "Cocoa powder",
+          "quantity": 5,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "panna-cotta",
+      "name": "Panna Cotta ai Frutti di Bosco",
+      "category": "Dolci",
+      "description": "Delicately set vanilla cream accompanied by a bright mixed-berry sauce.",
+      "price": 240,
+      "prepTime": 15,
+      "photoPath": "images/panna-cotta.jpg",
+      "recipe": [
+        {
+          "ingredientId": "heavy-cream",
+          "name": "Heavy cream",
+          "quantity": 120,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "milk",
+          "name": "Milk",
+          "quantity": 40,
+          "unit": "ml"
+        },
+        {
+          "ingredientId": "sugar",
+          "name": "Sugar",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "gelatin",
+          "name": "Gelatin",
+          "quantity": 3,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "vanilla",
+          "name": "Vanilla",
+          "quantity": 2,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "mixed-berries",
+          "name": "Mixed berries",
+          "quantity": 60,
+          "unit": "g"
+        }
+      ]
+    },
+    {
+      "id": "cannoli",
+      "name": "Cannoli Siciliani",
+      "category": "Dolci",
+      "description": "Crisp Sicilian pastry shells filled with sweet ricotta, chocolate chips and chopped pistachios.",
+      "price": 260,
+      "prepTime": 12,
+      "photoPath": "images/cannoli.jpg",
+      "recipe": [
+        {
+          "ingredientId": "cannoli-shells",
+          "name": "Cannoli shells",
+          "quantity": 40,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "ricotta",
+          "name": "Ricotta",
+          "quantity": 100,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "sugar",
+          "name": "Sugar",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "pistachios",
+          "name": "Pistachios",
+          "quantity": 15,
+          "unit": "g"
+        },
+        {
+          "ingredientId": "chocolate-chips",
+          "name": "Chocolate chips",
+          "quantity": 15,
+          "unit": "g"
+        }
+      ]
+    }
+  ],
+  "stock": [
+    {
+      "id": "arborio-rice",
+      "name": "Arborio rice",
+      "quantity": 2000,
+      "unit": "g",
+      "minLevel": 400,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "basil",
+      "name": "Basil",
+      "quantity": 500,
+      "unit": "g",
+      "minLevel": 100,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "bell-pepper",
+      "name": "Bell pepper",
+      "quantity": 1000,
+      "unit": "g",
+      "minLevel": 200,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "black-pepper",
+      "name": "Black pepper",
+      "quantity": 40,
+      "unit": "g",
+      "minLevel": 8,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "quantity": 800,
+      "unit": "g",
+      "minLevel": 160,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "quantity": 400,
+      "unit": "g",
+      "minLevel": 80,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "cannoli-shells",
+      "name": "Cannoli shells",
+      "quantity": 800,
+      "unit": "g",
+      "minLevel": 160,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "quantity": 800,
+      "unit": "g",
+      "minLevel": 160,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "quantity": 600,
+      "unit": "g",
+      "minLevel": 120,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "chicken-thigh",
+      "name": "Chicken thigh",
+      "quantity": 5000,
+      "unit": "g",
+      "minLevel": 1000,
+      "storageArea": "Freezer"
+    },
+    {
+      "id": "chili",
+      "name": "Chili",
+      "quantity": 40,
+      "unit": "g",
+      "minLevel": 8,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "chocolate-chips",
+      "name": "Chocolate chips",
+      "quantity": 300,
+      "unit": "g",
+      "minLevel": 60,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "cocoa-powder",
+      "name": "Cocoa powder",
+      "quantity": 100,
+      "unit": "g",
+      "minLevel": 20,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "cooked-arborio-rice",
+      "name": "Cooked Arborio rice",
+      "quantity": 3200,
+      "unit": "g",
+      "minLevel": 640,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "quantity": 1000,
+      "unit": "g",
+      "minLevel": 200,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "quantity": 5000,
+      "unit": "g",
+      "minLevel": 1000,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "quantity": 1000,
+      "unit": "ml",
+      "minLevel": 200,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "flour",
+      "name": "Flour",
+      "quantity": 400,
+      "unit": "g",
+      "minLevel": 80,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "fontina",
+      "name": "Fontina",
+      "quantity": 800,
+      "unit": "g",
+      "minLevel": 160,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "fresh-tagliatelle",
+      "name": "Fresh tagliatelle",
+      "quantity": 3600,
+      "unit": "g",
+      "minLevel": 720,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "frying-oil",
+      "name": "Frying oil",
+      "quantity": 400,
+      "unit": "ml",
+      "minLevel": 80,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "quantity": 100,
+      "unit": "g",
+      "minLevel": 20,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "gelatin",
+      "name": "Gelatin",
+      "quantity": 60,
+      "unit": "g",
+      "minLevel": 12,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "gorgonzola",
+      "name": "Gorgonzola",
+      "quantity": 800,
+      "unit": "g",
+      "minLevel": 160,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "ground-beef",
+      "name": "Ground beef",
+      "quantity": 3600,
+      "unit": "g",
+      "minLevel": 720,
+      "storageArea": "Freezer"
+    },
+    {
+      "id": "guanciale",
+      "name": "Guanciale",
+      "quantity": 1200,
+      "unit": "g",
+      "minLevel": 240,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "heavy-cream",
+      "name": "Heavy cream",
+      "quantity": 2400,
+      "unit": "ml",
+      "minLevel": 480,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "ladyfingers",
+      "name": "Ladyfingers",
+      "quantity": 900,
+      "unit": "g",
+      "minLevel": 180,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone",
+      "quantity": 1600,
+      "unit": "g",
+      "minLevel": 320,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "milk",
+      "name": "Milk",
+      "quantity": 800,
+      "unit": "ml",
+      "minLevel": 160,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "mixed-berries",
+      "name": "Mixed berries",
+      "quantity": 1200,
+      "unit": "g",
+      "minLevel": 240,
+      "storageArea": "Freezer"
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella",
+      "quantity": 5000,
+      "unit": "g",
+      "minLevel": 1000,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "mushrooms",
+      "name": "Mushrooms",
+      "quantity": 3000,
+      "unit": "g",
+      "minLevel": 600,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "olive-oil",
+      "name": "Olive oil",
+      "quantity": 600,
+      "unit": "ml",
+      "minLevel": 120,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "olives",
+      "name": "Olives",
+      "quantity": 600,
+      "unit": "g",
+      "minLevel": 120,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "quantity": 800,
+      "unit": "g",
+      "minLevel": 160,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan",
+      "quantity": 600,
+      "unit": "g",
+      "minLevel": 120,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "parsley",
+      "name": "Parsley",
+      "quantity": 100,
+      "unit": "g",
+      "minLevel": 20,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "pasteurized-egg-yolk",
+      "name": "Pasteurized egg yolk",
+      "quantity": 400,
+      "unit": "g",
+      "minLevel": 80,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "pecorino",
+      "name": "Pecorino",
+      "quantity": 700,
+      "unit": "g",
+      "minLevel": 140,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "penne",
+      "name": "Penne",
+      "quantity": 2400,
+      "unit": "g",
+      "minLevel": 480,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "pine-nuts",
+      "name": "Pine nuts",
+      "quantity": 300,
+      "unit": "g",
+      "minLevel": 60,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "pistachios",
+      "name": "Pistachios",
+      "quantity": 300,
+      "unit": "g",
+      "minLevel": 60,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "pizza-dough",
+      "name": "Pizza dough",
+      "quantity": 5000,
+      "unit": "g",
+      "minLevel": 1000,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "potato-gnocchi",
+      "name": "Potato gnocchi",
+      "quantity": 4000,
+      "unit": "g",
+      "minLevel": 800,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "prepared-beef-ragu",
+      "name": "Prepared beef ragù",
+      "quantity": 3000,
+      "unit": "g",
+      "minLevel": 600,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "prosciutto",
+      "name": "Prosciutto",
+      "quantity": 800,
+      "unit": "g",
+      "minLevel": 160,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta",
+      "quantity": 2000,
+      "unit": "g",
+      "minLevel": 400,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "rosemary",
+      "name": "Rosemary",
+      "quantity": 40,
+      "unit": "g",
+      "minLevel": 8,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "rustic-bread",
+      "name": "Rustic bread",
+      "quantity": 1600,
+      "unit": "g",
+      "minLevel": 320,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "quantity": 80,
+      "unit": "g",
+      "minLevel": 16,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "quantity": 60,
+      "unit": "g",
+      "minLevel": 12,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "quantity": 2400,
+      "unit": "g",
+      "minLevel": 480,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "spicy-salami",
+      "name": "Spicy salami",
+      "quantity": 1400,
+      "unit": "g",
+      "minLevel": 280,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "quantity": 400,
+      "unit": "g",
+      "minLevel": 80,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "quantity": 3000,
+      "unit": "g",
+      "minLevel": 600,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "tomato-sauce",
+      "name": "Tomato sauce",
+      "quantity": 3600,
+      "unit": "g",
+      "minLevel": 720,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "quantity": 40,
+      "unit": "g",
+      "minLevel": 8,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "veal",
+      "name": "Veal",
+      "quantity": 3600,
+      "unit": "g",
+      "minLevel": 720,
+      "storageArea": "Freezer"
+    },
+    {
+      "id": "vegetable-stock",
+      "name": "Vegetable stock",
+      "quantity": 8000,
+      "unit": "ml",
+      "minLevel": 1600,
+      "storageArea": "Refrigerator"
+    },
+    {
+      "id": "white-wine",
+      "name": "White wine",
+      "quantity": 800,
+      "unit": "ml",
+      "minLevel": 160,
+      "storageArea": "Dry storage"
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "quantity": 1000,
+      "unit": "g",
+      "minLevel": 200,
+      "storageArea": "Refrigerator"
+    }
+  ]
+}
